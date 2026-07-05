@@ -1,0 +1,14 @@
+
+.image-box {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.image-box img, .image-box svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
